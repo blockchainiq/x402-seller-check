@@ -1,0 +1,27 @@
+{
+  "name": "x402-seller-check",
+  "version": "0.1.0",
+  "description": "Check whether an x402 seller answers correctly, without paying, and verify signed Conformance Index receipts.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Blockchain IQ (GJL Digital Investments, LLC)",
+  "homepage": "https://www.blockchainiq.co/x402/index",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "check": "node src/cli.ts check",
+    "receipt": "node src/cli.ts receipt",
+    "test": "vitest run",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.0.0"
+  }
+}
